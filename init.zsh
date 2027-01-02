@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# Summary: Adds gh aliases and helpers for pull requests, gh extensions, org-wide repo loops and branch rulesets.
 ######################################################################
 #<
 #

@@ -18,7 +18,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Adds gh aliases and helpers for pull requests, gh extensions, org-wide repo loops and branch rulesets.
 
 ## Contributing
 
